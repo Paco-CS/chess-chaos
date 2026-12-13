@@ -3,7 +3,7 @@
 Roguelike de cartas sobre ajedrez de verdad: cada pieza se mueve con la carta de su tipo, cada jugada
 puntúa **FICHAS × MULT** y las cadenas de jugadas activan combos.
 
-**Jugar:** abre la página de este repositorio en GitHub Pages (el enlace del apartado *About*). Funciona en
+**Jugar:** https://paco-cs.github.io/chess-chaos/ — funciona en
 el ordenador y en el móvil (en horizontal). Para instalarlo como aplicación: en Android, menú ⋮ →
 *Instalar aplicación*; en iPhone, *Compartir* → *Añadir a pantalla de inicio*.
 
